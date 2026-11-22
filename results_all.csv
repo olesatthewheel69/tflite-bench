@@ -1,0 +1,421 @@
+network,budget,width,params,variant,processor,accuracy_percent,file_size_kB,median_inference_ms
+CNN,2500,16,2869,f32,AMD EPYC 7763 (GitHub Actions),77.12,16.0,0.0105
+CNN,2500,16,2869,fp16,AMD EPYC 7763 (GitHub Actions),77.14,11.4,0.0105
+CNN,2500,16,2869,dynrange,AMD EPYC 7763 (GitHub Actions),77.12,11.9,0.0115
+CNN,2500,16,2869,int8,AMD EPYC 7763 (GitHub Actions),76.38,10.1,0.0142
+CNN,5000,20,4305,f32,AMD EPYC 7763 (GitHub Actions),81.92,21.6,0.0184
+CNN,5000,20,4305,fp16,AMD EPYC 7763 (GitHub Actions),81.93,14.2,0.0184
+CNN,5000,20,4305,dynrange,AMD EPYC 7763 (GitHub Actions),81.93,11.8,0.021
+CNN,5000,20,4305,int8,AMD EPYC 7763 (GitHub Actions),81.28,11.9,0.0224
+CNN,10000,32,10341,f32,AMD EPYC 7763 (GitHub Actions),87.73,45.2,0.0293
+CNN,10000,32,10341,fp16,AMD EPYC 7763 (GitHub Actions),87.73,26.0,0.0293
+CNN,10000,32,10341,dynrange,AMD EPYC 7763 (GitHub Actions),87.7,19.4,0.0334
+CNN,10000,32,10341,int8,AMD EPYC 7763 (GitHub Actions),87.19,19.1,0.0362
+CNN,20000,44,18969,f32,AMD EPYC 7763 (GitHub Actions),89.97,78.9,0.055
+CNN,20000,44,18969,fp16,AMD EPYC 7763 (GitHub Actions),89.98,42.8,0.0554
+CNN,20000,44,18969,dynrange,AMD EPYC 7763 (GitHub Actions),89.97,29.4,0.0607
+CNN,20000,44,18969,int8,AMD EPYC 7763 (GitHub Actions),89.62,28.7,0.0664
+CNN,40000,64,39109,f32,AMD EPYC 7763 (GitHub Actions),92.91,157.6,0.1003
+CNN,40000,64,39109,fp16,AMD EPYC 7763 (GitHub Actions),92.91,82.1,0.1006
+CNN,40000,64,39109,dynrange,AMD EPYC 7763 (GitHub Actions),93.0,48.7,0.1099
+CNN,40000,64,39109,int8,AMD EPYC 7763 (GitHub Actions),92.64,50.5,0.1109
+CNN,80000,92,79401,f32,AMD EPYC 7763 (GitHub Actions),94.38,315.0,0.2047
+CNN,80000,92,79401,fp16,AMD EPYC 7763 (GitHub Actions),94.37,160.8,0.2051
+CNN,80000,92,79401,dynrange,AMD EPYC 7763 (GitHub Actions),94.34,90.5,0.2124
+CNN,80000,92,79401,int8,AMD EPYC 7763 (GitHub Actions),94.18,92.8,0.2209
+CNN,160000,132,161441,f32,AMD EPYC 7763 (GitHub Actions),94.8,635.5,0.4274
+CNN,160000,132,161441,fp16,AMD EPYC 7763 (GitHub Actions),94.8,321.1,0.4286
+CNN,160000,132,161441,dynrange,AMD EPYC 7763 (GitHub Actions),94.82,170.4,0.3957
+CNN,160000,132,161441,int8,AMD EPYC 7763 (GitHub Actions),94.78,177.2,0.417
+LSTM,2500,12,2921,f32,AMD EPYC 7763 (GitHub Actions),81.56,38.2,1.4955
+LSTM,2500,12,2921,fp16,AMD EPYC 7763 (GitHub Actions),81.58,30.1,1.4889
+LSTM,2500,12,2921,dynrange,AMD EPYC 7763 (GitHub Actions),81.56,38.2,1.4733
+LSTM,5000,16,4661,f32,AMD EPYC 7763 (GitHub Actions),82.88,47.7,1.5031
+LSTM,5000,16,4661,fp16,AMD EPYC 7763 (GitHub Actions),82.87,34.8,1.516
+LSTM,5000,16,4661,dynrange,AMD EPYC 7763 (GitHub Actions),82.88,37.9,1.5653
+LSTM,10000,24,9293,f32,AMD EPYC 7763 (GitHub Actions),88.82,71.3,1.6747
+LSTM,10000,24,9293,fp16,AMD EPYC 7763 (GitHub Actions),88.83,46.6,1.6778
+LSTM,10000,24,9293,dynrange,AMD EPYC 7763 (GitHub Actions),88.84,49.8,1.6962
+LSTM,20000,36,19121,f32,AMD EPYC 7763 (GitHub Actions),91.15,117.8,1.936
+LSTM,20000,36,19121,fp16,AMD EPYC 7763 (GitHub Actions),91.14,69.9,1.9432
+LSTM,20000,36,19121,dynrange,AMD EPYC 7763 (GitHub Actions),91.19,70.3,1.9596
+LSTM,40000,52,37601,f32,AMD EPYC 7763 (GitHub Actions),92.46,200.9,2.3067
+LSTM,40000,52,37601,fp16,AMD EPYC 7763 (GitHub Actions),92.45,111.4,2.2976
+LSTM,40000,52,37601,dynrange,AMD EPYC 7763 (GitHub Actions),92.43,102.9,2.185
+LSTM,80000,76,76841,f32,AMD EPYC 7763 (GitHub Actions),93.07,370.5,3.0999
+LSTM,80000,76,76841,fp16,AMD EPYC 7763 (GitHub Actions),93.07,196.2,3.0934
+LSTM,80000,76,76841,dynrange,AMD EPYC 7763 (GitHub Actions),93.13,163.1,2.6982
+LSTM,160000,112,161621,f32,AMD EPYC 7763 (GitHub Actions),94.3,726.1,4.8634
+LSTM,160000,112,161621,fp16,AMD EPYC 7763 (GitHub Actions),94.3,374.0,4.8857
+LSTM,160000,112,161621,dynrange,AMD EPYC 7763 (GitHub Actions),94.33,278.7,3.5185
+MHA,2500,20,1993,f32,AMD EPYC 7763 (GitHub Actions),85.49,24.6,0.3049
+MHA,2500,20,1993,fp16,AMD EPYC 7763 (GitHub Actions),85.5,23.6,0.3056
+MHA,2500,20,1993,dynrange,AMD EPYC 7763 (GitHub Actions),85.49,24.6,0.3052
+MHA,2500,20,1993,int8,AMD EPYC 7763 (GitHub Actions),77.75,24.5,2.2091
+MHA,5000,32,5253,f32,AMD EPYC 7763 (GitHub Actions),89.95,37.3,0.3213
+MHA,5000,32,5253,fp16,AMD EPYC 7763 (GitHub Actions),89.94,29.9,0.3217
+MHA,5000,32,5253,dynrange,AMD EPYC 7763 (GitHub Actions),89.95,37.3,0.3219
+MHA,5000,32,5253,int8,AMD EPYC 7763 (GitHub Actions),82.2,29.2,2.77
+MHA,10000,48,10949,f32,AMD EPYC 7763 (GitHub Actions),91.83,59.6,0.3642
+MHA,10000,48,10949,fp16,AMD EPYC 7763 (GitHub Actions),91.82,41.1,0.3649
+MHA,10000,48,10949,dynrange,AMD EPYC 7763 (GitHub Actions),91.87,35.4,0.4088
+MHA,10000,48,10949,int8,AMD EPYC 7763 (GitHub Actions),85.99,36.6,3.385
+MHA,20000,68,19849,f32,AMD EPYC 7763 (GitHub Actions),92.34,94.3,0.4151
+MHA,20000,68,19849,fp16,AMD EPYC 7763 (GitHub Actions),92.34,58.4,0.4145
+MHA,20000,68,19849,dynrange,AMD EPYC 7763 (GitHub Actions),92.3,43.8,0.4824
+MHA,20000,68,19849,int8,AMD EPYC 7763 (GitHub Actions),88.26,47.4,2.7497
+MHA,40000,96,40325,f32,AMD EPYC 7763 (GitHub Actions),92.61,174.3,0.516
+MHA,40000,96,40325,fp16,AMD EPYC 7763 (GitHub Actions),92.62,98.4,0.5164
+MHA,40000,96,40325,dynrange,AMD EPYC 7763 (GitHub Actions),92.58,67.2,0.5942
+MHA,40000,96,40325,int8,AMD EPYC 7763 (GitHub Actions),90.49,70.8,3.6975
+MHA,80000,136,78885,f32,AMD EPYC 7763 (GitHub Actions),92.53,325.0,0.8396
+MHA,80000,136,78885,fp16,AMD EPYC 7763 (GitHub Actions),92.54,173.7,0.8382
+MHA,80000,136,78885,dynrange,AMD EPYC 7763 (GitHub Actions),92.52,109.4,0.8702
+MHA,80000,136,78885,int8,AMD EPYC 7763 (GitHub Actions),90.5,113.0,3.9281
+MHA,160000,196,157577,f32,AMD EPYC 7763 (GitHub Actions),92.78,632.3,1.1359
+MHA,160000,196,157577,fp16,AMD EPYC 7763 (GitHub Actions),92.79,327.4,1.1353
+MHA,160000,196,157577,dynrange,AMD EPYC 7763 (GitHub Actions),92.77,192.9,1.1966
+MHA,160000,196,157577,int8,AMD EPYC 7763 (GitHub Actions),85.26,196.5,4.791
+MLP-Mixer,2500,12,2263,f32,AMD EPYC 7763 (GitHub Actions),67.71,19.4,0.0084
+MLP-Mixer,2500,12,2263,fp16,AMD EPYC 7763 (GitHub Actions),67.7,16.7,0.0084
+MLP-Mixer,2500,12,2263,dynrange,AMD EPYC 7763 (GitHub Actions),67.71,19.4,0.0084
+MLP-Mixer,2500,12,2263,int8,AMD EPYC 7763 (GitHub Actions),54.91,17.9,0.0252
+MLP-Mixer,5000,28,5159,f32,AMD EPYC 7763 (GitHub Actions),78.57,30.7,0.0117
+MLP-Mixer,5000,28,5159,fp16,AMD EPYC 7763 (GitHub Actions),78.58,22.4,0.0117
+MLP-Mixer,5000,28,5159,dynrange,AMD EPYC 7763 (GitHub Actions),78.51,23.9,0.0133
+MLP-Mixer,5000,28,5159,int8,AMD EPYC 7763 (GitHub Actions),73.83,21.5,0.043
+MLP-Mixer,10000,56,10227,f32,AMD EPYC 7763 (GitHub Actions),83.96,50.5,0.0209
+MLP-Mixer,10000,56,10227,fp16,AMD EPYC 7763 (GitHub Actions),83.96,32.3,0.0212
+MLP-Mixer,10000,56,10227,dynrange,AMD EPYC 7763 (GitHub Actions),84.06,24.8,0.0309
+MLP-Mixer,10000,56,10227,int8,AMD EPYC 7763 (GitHub Actions),80.27,28.0,0.0764
+MLP-Mixer,20000,108,19639,f32,AMD EPYC 7763 (GitHub Actions),87.53,87.3,0.0482
+MLP-Mixer,20000,108,19639,fp16,AMD EPYC 7763 (GitHub Actions),87.54,50.7,0.0483
+MLP-Mixer,20000,108,19639,dynrange,AMD EPYC 7763 (GitHub Actions),87.46,36.9,0.069
+MLP-Mixer,20000,108,19639,int8,AMD EPYC 7763 (GitHub Actions),82.61,39.9,0.1471
+MLP-Mixer,40000,220,39911,f32,AMD EPYC 7763 (GitHub Actions),90.37,166.5,0.1392
+MLP-Mixer,40000,220,39911,fp16,AMD EPYC 7763 (GitHub Actions),90.37,90.2,0.1388
+MLP-Mixer,40000,220,39911,dynrange,AMD EPYC 7763 (GitHub Actions),90.36,59.8,0.1892
+MLP-Mixer,40000,220,39911,int8,AMD EPYC 7763 (GitHub Actions),82.64,65.6,0.3403
+MLP-Mixer,80000,440,79731,f32,AMD EPYC 7763 (GitHub Actions),92.18,322.0,0.4718
+MLP-Mixer,80000,440,79731,fp16,AMD EPYC 7763 (GitHub Actions),92.17,168.0,0.4773
+MLP-Mixer,80000,440,79731,dynrange,AMD EPYC 7763 (GitHub Actions),92.15,107.7,0.6009
+MLP-Mixer,80000,440,79731,int8,AMD EPYC 7763 (GitHub Actions),85.06,116.1,0.898
+MLP-Mixer,160000,884,160095,f32,AMD EPYC 7763 (GitHub Actions),93.4,636.0,1.7078
+MLP-Mixer,160000,884,160095,fp16,AMD EPYC 7763 (GitHub Actions),93.4,325.0,1.7045
+MLP-Mixer,160000,884,160095,dynrange,AMD EPYC 7763 (GitHub Actions),93.37,204.4,2.0922
+MLP-Mixer,160000,884,160095,int8,AMD EPYC 7763 (GitHub Actions),91.58,218.0,2.7305
+CNN,2500,16,2869,f32,Arm Neoverse N2 (GitHub Actions),77.12,16.0,0.0162
+CNN,2500,16,2869,fp16,Arm Neoverse N2 (GitHub Actions),77.14,11.4,0.0162
+CNN,2500,16,2869,dynrange,Arm Neoverse N2 (GitHub Actions),77.12,11.9,0.0132
+CNN,2500,16,2869,int8,Arm Neoverse N2 (GitHub Actions),76.38,10.1,0.0081
+CNN,5000,20,4305,f32,Arm Neoverse N2 (GitHub Actions),81.92,21.6,0.0279
+CNN,5000,20,4305,fp16,Arm Neoverse N2 (GitHub Actions),81.93,14.2,0.0279
+CNN,5000,20,4305,dynrange,Arm Neoverse N2 (GitHub Actions),81.93,11.8,0.0193
+CNN,5000,20,4305,int8,Arm Neoverse N2 (GitHub Actions),81.28,11.9,0.0149
+CNN,10000,32,10341,f32,Arm Neoverse N2 (GitHub Actions),87.73,45.2,0.0507
+CNN,10000,32,10341,fp16,Arm Neoverse N2 (GitHub Actions),87.73,26.0,0.0508
+CNN,10000,32,10341,dynrange,Arm Neoverse N2 (GitHub Actions),87.7,19.4,0.0226
+CNN,10000,32,10341,int8,Arm Neoverse N2 (GitHub Actions),87.19,19.1,0.0177
+CNN,20000,44,18969,f32,Arm Neoverse N2 (GitHub Actions),89.97,78.9,0.1006
+CNN,20000,44,18969,fp16,Arm Neoverse N2 (GitHub Actions),89.98,42.8,0.1006
+CNN,20000,44,18969,dynrange,Arm Neoverse N2 (GitHub Actions),89.97,29.4,0.0437
+CNN,20000,44,18969,int8,Arm Neoverse N2 (GitHub Actions),89.62,28.7,0.0309
+CNN,40000,64,39109,f32,Arm Neoverse N2 (GitHub Actions),92.91,157.6,0.1805
+CNN,40000,64,39109,fp16,Arm Neoverse N2 (GitHub Actions),92.91,82.1,0.1806
+CNN,40000,64,39109,dynrange,Arm Neoverse N2 (GitHub Actions),93.0,48.7,0.0588
+CNN,40000,64,39109,int8,Arm Neoverse N2 (GitHub Actions),92.64,50.5,0.0466
+CNN,80000,92,79401,f32,Arm Neoverse N2 (GitHub Actions),94.38,315.0,0.3834
+CNN,80000,92,79401,fp16,Arm Neoverse N2 (GitHub Actions),94.37,160.8,0.3837
+CNN,80000,92,79401,dynrange,Arm Neoverse N2 (GitHub Actions),94.34,90.5,0.1027
+CNN,80000,92,79401,int8,Arm Neoverse N2 (GitHub Actions),94.18,92.8,0.089
+CNN,160000,132,161441,f32,Arm Neoverse N2 (GitHub Actions),94.8,635.5,0.7743
+CNN,160000,132,161441,fp16,Arm Neoverse N2 (GitHub Actions),94.8,321.1,0.7731
+CNN,160000,132,161441,dynrange,Arm Neoverse N2 (GitHub Actions),94.82,170.4,0.1834
+CNN,160000,132,161441,int8,Arm Neoverse N2 (GitHub Actions),94.78,177.2,0.1661
+LSTM,2500,12,2921,f32,Arm Neoverse N2 (GitHub Actions),81.56,38.2,1.2743
+LSTM,2500,12,2921,fp16,Arm Neoverse N2 (GitHub Actions),81.58,30.1,1.2779
+LSTM,2500,12,2921,dynrange,Arm Neoverse N2 (GitHub Actions),81.56,38.2,1.2729
+LSTM,5000,16,4661,f32,Arm Neoverse N2 (GitHub Actions),82.88,47.7,1.3273
+LSTM,5000,16,4661,fp16,Arm Neoverse N2 (GitHub Actions),82.87,34.8,1.3259
+LSTM,5000,16,4661,dynrange,Arm Neoverse N2 (GitHub Actions),82.88,37.9,1.3731
+LSTM,10000,24,9293,f32,Arm Neoverse N2 (GitHub Actions),88.82,71.3,1.5035
+LSTM,10000,24,9293,fp16,Arm Neoverse N2 (GitHub Actions),88.83,46.6,1.4973
+LSTM,10000,24,9293,dynrange,Arm Neoverse N2 (GitHub Actions),88.84,49.8,1.5148
+LSTM,20000,36,19121,f32,Arm Neoverse N2 (GitHub Actions),91.15,117.8,1.7657
+LSTM,20000,36,19121,fp16,Arm Neoverse N2 (GitHub Actions),91.14,69.9,1.7509
+LSTM,20000,36,19121,dynrange,Arm Neoverse N2 (GitHub Actions),91.19,70.3,1.7545
+LSTM,40000,52,37601,f32,Arm Neoverse N2 (GitHub Actions),92.46,200.9,2.1671
+LSTM,40000,52,37601,fp16,Arm Neoverse N2 (GitHub Actions),92.45,111.4,2.1671
+LSTM,40000,52,37601,dynrange,Arm Neoverse N2 (GitHub Actions),92.43,102.9,1.9941
+LSTM,80000,76,76841,f32,Arm Neoverse N2 (GitHub Actions),93.07,370.5,2.9627
+LSTM,80000,76,76841,fp16,Arm Neoverse N2 (GitHub Actions),93.07,196.2,2.9565
+LSTM,80000,76,76841,dynrange,Arm Neoverse N2 (GitHub Actions),93.13,163.1,2.5316
+LSTM,160000,112,161621,f32,Arm Neoverse N2 (GitHub Actions),94.3,726.1,4.5216
+LSTM,160000,112,161621,fp16,Arm Neoverse N2 (GitHub Actions),94.3,374.0,4.5389
+LSTM,160000,112,161621,dynrange,Arm Neoverse N2 (GitHub Actions),94.33,278.7,3.3222
+MHA,2500,20,1993,f32,Arm Neoverse N2 (GitHub Actions),85.49,24.6,0.4916
+MHA,2500,20,1993,fp16,Arm Neoverse N2 (GitHub Actions),85.5,23.6,0.4913
+MHA,2500,20,1993,dynrange,Arm Neoverse N2 (GitHub Actions),85.49,24.6,0.4888
+MHA,2500,20,1993,int8,Arm Neoverse N2 (GitHub Actions),77.75,24.5,2.82
+MHA,5000,32,5253,f32,Arm Neoverse N2 (GitHub Actions),89.95,37.3,0.5366
+MHA,5000,32,5253,fp16,Arm Neoverse N2 (GitHub Actions),89.94,29.9,0.5343
+MHA,5000,32,5253,dynrange,Arm Neoverse N2 (GitHub Actions),89.95,37.3,0.5329
+MHA,5000,32,5253,int8,Arm Neoverse N2 (GitHub Actions),82.2,29.2,5.0251
+MHA,10000,48,10949,f32,Arm Neoverse N2 (GitHub Actions),91.83,59.6,0.5983
+MHA,10000,48,10949,fp16,Arm Neoverse N2 (GitHub Actions),91.82,41.1,0.6029
+MHA,10000,48,10949,dynrange,Arm Neoverse N2 (GitHub Actions),91.87,35.4,0.6207
+MHA,10000,48,10949,int8,Arm Neoverse N2 (GitHub Actions),85.99,36.6,7.2031
+MHA,20000,68,19849,f32,Arm Neoverse N2 (GitHub Actions),92.34,94.3,0.7307
+MHA,20000,68,19849,fp16,Arm Neoverse N2 (GitHub Actions),92.34,58.4,0.7254
+MHA,20000,68,19849,dynrange,Arm Neoverse N2 (GitHub Actions),92.3,43.8,0.7001
+MHA,20000,68,19849,int8,Arm Neoverse N2 (GitHub Actions),88.26,47.4,2.6946
+MHA,40000,96,40325,f32,Arm Neoverse N2 (GitHub Actions),92.61,174.3,0.9588
+MHA,40000,96,40325,fp16,Arm Neoverse N2 (GitHub Actions),92.62,98.4,0.9565
+MHA,40000,96,40325,dynrange,Arm Neoverse N2 (GitHub Actions),92.58,67.2,0.8372
+MHA,40000,96,40325,int8,Arm Neoverse N2 (GitHub Actions),90.49,70.8,5.3872
+MHA,80000,136,78885,f32,Arm Neoverse N2 (GitHub Actions),92.53,325.0,1.5838
+MHA,80000,136,78885,fp16,Arm Neoverse N2 (GitHub Actions),92.54,173.7,1.5836
+MHA,80000,136,78885,dynrange,Arm Neoverse N2 (GitHub Actions),92.52,109.4,1.098
+MHA,80000,136,78885,int8,Arm Neoverse N2 (GitHub Actions),90.5,113.0,4.5682
+MHA,160000,196,157577,f32,Arm Neoverse N2 (GitHub Actions),92.78,632.3,2.1807
+MHA,160000,196,157577,fp16,Arm Neoverse N2 (GitHub Actions),92.79,327.4,2.1795
+MHA,160000,196,157577,dynrange,Arm Neoverse N2 (GitHub Actions),92.77,192.9,1.3124
+MHA,160000,196,157577,int8,Arm Neoverse N2 (GitHub Actions),85.26,196.5,5.114
+MLP-Mixer,2500,12,2263,f32,Arm Neoverse N2 (GitHub Actions),67.71,19.4,0.0095
+MLP-Mixer,2500,12,2263,fp16,Arm Neoverse N2 (GitHub Actions),67.7,16.7,0.0096
+MLP-Mixer,2500,12,2263,dynrange,Arm Neoverse N2 (GitHub Actions),67.71,19.4,0.0095
+MLP-Mixer,2500,12,2263,int8,Arm Neoverse N2 (GitHub Actions),54.91,17.9,0.0217
+MLP-Mixer,5000,28,5159,f32,Arm Neoverse N2 (GitHub Actions),78.57,30.7,0.0195
+MLP-Mixer,5000,28,5159,fp16,Arm Neoverse N2 (GitHub Actions),78.58,22.4,0.0195
+MLP-Mixer,5000,28,5159,dynrange,Arm Neoverse N2 (GitHub Actions),78.51,23.9,0.0166
+MLP-Mixer,5000,28,5159,int8,Arm Neoverse N2 (GitHub Actions),73.83,21.5,0.0382
+MLP-Mixer,10000,56,10227,f32,Arm Neoverse N2 (GitHub Actions),83.96,50.5,0.0389
+MLP-Mixer,10000,56,10227,fp16,Arm Neoverse N2 (GitHub Actions),83.96,32.3,0.0389
+MLP-Mixer,10000,56,10227,dynrange,Arm Neoverse N2 (GitHub Actions),84.06,24.8,0.0288
+MLP-Mixer,10000,56,10227,int8,Arm Neoverse N2 (GitHub Actions),80.27,28.0,0.0666
+MLP-Mixer,20000,108,19639,f32,Arm Neoverse N2 (GitHub Actions),87.53,87.3,0.1131
+MLP-Mixer,20000,108,19639,fp16,Arm Neoverse N2 (GitHub Actions),87.54,50.7,0.1131
+MLP-Mixer,20000,108,19639,dynrange,Arm Neoverse N2 (GitHub Actions),87.46,36.9,0.0599
+MLP-Mixer,20000,108,19639,int8,Arm Neoverse N2 (GitHub Actions),82.61,39.9,0.1255
+MLP-Mixer,40000,220,39911,f32,Arm Neoverse N2 (GitHub Actions),90.37,166.5,0.3704
+MLP-Mixer,40000,220,39911,fp16,Arm Neoverse N2 (GitHub Actions),90.37,90.2,0.3706
+MLP-Mixer,40000,220,39911,dynrange,Arm Neoverse N2 (GitHub Actions),90.36,59.8,0.1535
+MLP-Mixer,40000,220,39911,int8,Arm Neoverse N2 (GitHub Actions),82.64,65.6,0.2683
+MLP-Mixer,80000,440,79731,f32,Arm Neoverse N2 (GitHub Actions),92.18,322.0,1.2693
+MLP-Mixer,80000,440,79731,fp16,Arm Neoverse N2 (GitHub Actions),92.17,168.0,1.2731
+MLP-Mixer,80000,440,79731,dynrange,Arm Neoverse N2 (GitHub Actions),92.15,107.7,0.4112
+MLP-Mixer,80000,440,79731,int8,Arm Neoverse N2 (GitHub Actions),85.06,116.1,0.6339
+MLP-Mixer,160000,884,160095,f32,Arm Neoverse N2 (GitHub Actions),93.4,636.0,4.9309
+MLP-Mixer,160000,884,160095,fp16,Arm Neoverse N2 (GitHub Actions),93.4,325.0,4.9532
+MLP-Mixer,160000,884,160095,dynrange,Arm Neoverse N2 (GitHub Actions),93.37,204.4,1.3539
+MLP-Mixer,160000,884,160095,int8,Arm Neoverse N2 (GitHub Actions),91.58,218.0,1.6988
+CNN,2500,16,2869,f32,Intel Core i5-1135G7 (local),77.12,16.0,0.009
+CNN,2500,16,2869,fp16,Intel Core i5-1135G7 (local),77.14,11.4,0.0099
+CNN,2500,16,2869,dynrange,Intel Core i5-1135G7 (local),77.12,11.9,0.0083
+CNN,2500,16,2869,int8,Intel Core i5-1135G7 (local),76.38,10.1,0.0067
+CNN,5000,20,4305,f32,Intel Core i5-1135G7 (local),81.92,21.6,0.0183
+CNN,5000,20,4305,fp16,Intel Core i5-1135G7 (local),81.93,14.2,0.0182
+CNN,5000,20,4305,dynrange,Intel Core i5-1135G7 (local),81.93,11.8,0.0122
+CNN,5000,20,4305,int8,Intel Core i5-1135G7 (local),81.28,11.9,0.0103
+CNN,10000,32,10341,f32,Intel Core i5-1135G7 (local),87.73,45.2,0.0243
+CNN,10000,32,10341,fp16,Intel Core i5-1135G7 (local),87.73,26.0,0.0245
+CNN,10000,32,10341,dynrange,Intel Core i5-1135G7 (local),87.7,19.4,0.0147
+CNN,10000,32,10341,int8,Intel Core i5-1135G7 (local),87.19,19.1,0.0127
+CNN,20000,44,18969,f32,Intel Core i5-1135G7 (local),89.97,78.9,0.0507
+CNN,20000,44,18969,fp16,Intel Core i5-1135G7 (local),89.98,42.8,0.0506
+CNN,20000,44,18969,dynrange,Intel Core i5-1135G7 (local),89.97,29.4,0.0239
+CNN,20000,44,18969,int8,Intel Core i5-1135G7 (local),89.62,28.7,0.0208
+CNN,40000,64,39109,f32,Intel Core i5-1135G7 (local),92.91,157.6,0.0806
+CNN,40000,64,39109,fp16,Intel Core i5-1135G7 (local),92.91,82.1,0.0844
+CNN,40000,64,39109,dynrange,Intel Core i5-1135G7 (local),93.0,48.7,0.0466
+CNN,40000,64,39109,int8,Intel Core i5-1135G7 (local),92.64,50.5,0.0349
+CNN,80000,92,79401,f32,Intel Core i5-1135G7 (local),94.38,315.0,0.1651
+CNN,80000,92,79401,fp16,Intel Core i5-1135G7 (local),94.37,160.8,0.174
+CNN,80000,92,79401,dynrange,Intel Core i5-1135G7 (local),94.34,90.5,0.0793
+CNN,80000,92,79401,int8,Intel Core i5-1135G7 (local),94.18,92.8,0.0634
+CNN,160000,132,161441,f32,Intel Core i5-1135G7 (local),94.8,635.5,0.4831
+CNN,160000,132,161441,fp16,Intel Core i5-1135G7 (local),94.8,321.1,0.4807
+CNN,160000,132,161441,dynrange,Intel Core i5-1135G7 (local),94.82,170.4,0.1358
+CNN,160000,132,161441,int8,Intel Core i5-1135G7 (local),94.78,177.2,0.1436
+LSTM,2500,12,2921,f32,Intel Core i5-1135G7 (local),81.56,38.2,1.9128
+LSTM,2500,12,2921,fp16,Intel Core i5-1135G7 (local),81.58,30.1,1.8205
+LSTM,2500,12,2921,dynrange,Intel Core i5-1135G7 (local),81.56,38.2,1.9544
+LSTM,5000,16,4661,f32,Intel Core i5-1135G7 (local),82.88,47.7,1.941
+LSTM,5000,16,4661,fp16,Intel Core i5-1135G7 (local),82.87,34.8,1.8453
+LSTM,5000,16,4661,dynrange,Intel Core i5-1135G7 (local),82.88,37.9,1.9528
+LSTM,10000,24,9293,f32,Intel Core i5-1135G7 (local),88.82,71.3,2.1186
+LSTM,10000,24,9293,fp16,Intel Core i5-1135G7 (local),88.83,46.6,1.9719
+LSTM,10000,24,9293,dynrange,Intel Core i5-1135G7 (local),88.84,49.8,2.0742
+LSTM,20000,36,19121,f32,Intel Core i5-1135G7 (local),91.15,117.8,2.2194
+LSTM,20000,36,19121,fp16,Intel Core i5-1135G7 (local),91.14,69.9,2.3945
+LSTM,20000,36,19121,dynrange,Intel Core i5-1135G7 (local),91.19,70.3,2.2012
+LSTM,40000,52,37601,f32,Intel Core i5-1135G7 (local),92.46,200.9,2.5742
+LSTM,40000,52,37601,fp16,Intel Core i5-1135G7 (local),92.45,111.4,2.4361
+LSTM,40000,52,37601,dynrange,Intel Core i5-1135G7 (local),92.43,102.9,2.2619
+LSTM,80000,76,76841,f32,Intel Core i5-1135G7 (local),93.07,370.5,2.837
+LSTM,80000,76,76841,fp16,Intel Core i5-1135G7 (local),93.07,196.2,2.8222
+LSTM,80000,76,76841,dynrange,Intel Core i5-1135G7 (local),93.13,163.1,2.6089
+LSTM,160000,112,161621,f32,Intel Core i5-1135G7 (local),94.3,726.1,3.5039
+LSTM,160000,112,161621,fp16,Intel Core i5-1135G7 (local),94.3,374.0,3.5776
+LSTM,160000,112,161621,dynrange,Intel Core i5-1135G7 (local),94.33,278.7,3.0639
+MHA,2500,20,1993,f32,Intel Core i5-1135G7 (local),85.49,24.6,0.3952
+MHA,2500,20,1993,fp16,Intel Core i5-1135G7 (local),85.5,23.6,0.3835
+MHA,2500,20,1993,dynrange,Intel Core i5-1135G7 (local),85.49,24.6,0.387
+MHA,2500,20,1993,int8,Intel Core i5-1135G7 (local),77.75,24.5,5.6638
+MHA,5000,32,5253,f32,Intel Core i5-1135G7 (local),89.95,37.3,0.3838
+MHA,5000,32,5253,fp16,Intel Core i5-1135G7 (local),89.94,29.9,0.3838
+MHA,5000,32,5253,dynrange,Intel Core i5-1135G7 (local),89.95,37.3,0.3867
+MHA,5000,32,5253,int8,Intel Core i5-1135G7 (local),82.2,29.2,5.9199
+MHA,10000,48,10949,f32,Intel Core i5-1135G7 (local),91.83,59.6,0.4333
+MHA,10000,48,10949,fp16,Intel Core i5-1135G7 (local),91.82,41.1,0.4222
+MHA,10000,48,10949,dynrange,Intel Core i5-1135G7 (local),91.87,35.4,0.4982
+MHA,10000,48,10949,int8,Intel Core i5-1135G7 (local),85.99,36.6,7.0103
+MHA,20000,68,19849,f32,Intel Core i5-1135G7 (local),92.34,94.3,0.4658
+MHA,20000,68,19849,fp16,Intel Core i5-1135G7 (local),92.34,58.4,0.4655
+MHA,20000,68,19849,dynrange,Intel Core i5-1135G7 (local),92.3,43.8,0.5389
+MHA,20000,68,19849,int8,Intel Core i5-1135G7 (local),88.26,47.4,6.5257
+MHA,40000,96,40325,f32,Intel Core i5-1135G7 (local),92.61,174.3,0.5444
+MHA,40000,96,40325,fp16,Intel Core i5-1135G7 (local),92.62,98.4,0.5453
+MHA,40000,96,40325,dynrange,Intel Core i5-1135G7 (local),92.58,67.2,0.603
+MHA,40000,96,40325,int8,Intel Core i5-1135G7 (local),90.49,70.8,7.3119
+MHA,80000,136,78885,f32,Intel Core i5-1135G7 (local),92.53,325.0,0.7644
+MHA,80000,136,78885,fp16,Intel Core i5-1135G7 (local),92.54,173.7,0.7638
+MHA,80000,136,78885,dynrange,Intel Core i5-1135G7 (local),92.52,109.4,0.6942
+MHA,80000,136,78885,int8,Intel Core i5-1135G7 (local),90.5,113.0,7.8463
+MHA,160000,196,157577,f32,Intel Core i5-1135G7 (local),92.78,632.3,1.0615
+MHA,160000,196,157577,fp16,Intel Core i5-1135G7 (local),92.79,327.4,1.0586
+MHA,160000,196,157577,dynrange,Intel Core i5-1135G7 (local),92.77,192.9,0.8768
+MHA,160000,196,157577,int8,Intel Core i5-1135G7 (local),85.26,196.5,9.5122
+MLP-Mixer,2500,12,2263,f32,Intel Core i5-1135G7 (local),67.71,19.4,0.0075
+MLP-Mixer,2500,12,2263,fp16,Intel Core i5-1135G7 (local),67.7,16.7,0.0077
+MLP-Mixer,2500,12,2263,dynrange,Intel Core i5-1135G7 (local),67.71,19.4,0.008
+MLP-Mixer,2500,12,2263,int8,Intel Core i5-1135G7 (local),54.91,17.9,0.0399
+MLP-Mixer,5000,28,5159,f32,Intel Core i5-1135G7 (local),78.57,30.7,0.0112
+MLP-Mixer,5000,28,5159,fp16,Intel Core i5-1135G7 (local),78.58,22.4,0.0115
+MLP-Mixer,5000,28,5159,dynrange,Intel Core i5-1135G7 (local),78.51,23.9,0.0138
+MLP-Mixer,5000,28,5159,int8,Intel Core i5-1135G7 (local),73.83,21.5,0.0634
+MLP-Mixer,10000,56,10227,f32,Intel Core i5-1135G7 (local),83.96,50.5,0.0204
+MLP-Mixer,10000,56,10227,fp16,Intel Core i5-1135G7 (local),83.96,32.3,0.0205
+MLP-Mixer,10000,56,10227,dynrange,Intel Core i5-1135G7 (local),84.06,24.8,0.0343
+MLP-Mixer,10000,56,10227,int8,Intel Core i5-1135G7 (local),80.27,28.0,0.1038
+MLP-Mixer,20000,108,19639,f32,Intel Core i5-1135G7 (local),87.53,87.3,0.0478
+MLP-Mixer,20000,108,19639,fp16,Intel Core i5-1135G7 (local),87.54,50.7,0.0478
+MLP-Mixer,20000,108,19639,dynrange,Intel Core i5-1135G7 (local),87.46,36.9,0.0653
+MLP-Mixer,20000,108,19639,int8,Intel Core i5-1135G7 (local),82.61,39.9,0.1829
+MLP-Mixer,40000,220,39911,f32,Intel Core i5-1135G7 (local),90.37,166.5,0.1343
+MLP-Mixer,40000,220,39911,fp16,Intel Core i5-1135G7 (local),90.37,90.2,0.1338
+MLP-Mixer,40000,220,39911,dynrange,Intel Core i5-1135G7 (local),90.36,59.8,0.1432
+MLP-Mixer,40000,220,39911,int8,Intel Core i5-1135G7 (local),82.64,65.6,0.3615
+MLP-Mixer,80000,440,79731,f32,Intel Core i5-1135G7 (local),92.18,322.0,0.4316
+MLP-Mixer,80000,440,79731,fp16,Intel Core i5-1135G7 (local),92.17,168.0,0.4315
+MLP-Mixer,80000,440,79731,dynrange,Intel Core i5-1135G7 (local),92.15,107.7,0.3783
+MLP-Mixer,80000,440,79731,int8,Intel Core i5-1135G7 (local),85.06,116.1,0.7346
+MLP-Mixer,160000,884,160095,f32,Intel Core i5-1135G7 (local),93.4,636.0,1.6116
+MLP-Mixer,160000,884,160095,fp16,Intel Core i5-1135G7 (local),93.4,325.0,1.5113
+MLP-Mixer,160000,884,160095,dynrange,Intel Core i5-1135G7 (local),93.37,204.4,1.1704
+MLP-Mixer,160000,884,160095,int8,Intel Core i5-1135G7 (local),91.58,218.0,1.7847
+CNN,2500,16,2869,f32,Intel Xeon @ 2.20GHz (Kaggle),77.12,16.0,0.0149
+CNN,2500,16,2869,fp16,Intel Xeon @ 2.20GHz (Kaggle),77.14,11.4,0.015
+CNN,2500,16,2869,dynrange,Intel Xeon @ 2.20GHz (Kaggle),77.12,11.9,0.0172
+CNN,2500,16,2869,int8,Intel Xeon @ 2.20GHz (Kaggle),76.38,10.1,0.0206
+CNN,5000,20,4305,f32,Intel Xeon @ 2.20GHz (Kaggle),81.92,21.6,0.0267
+CNN,5000,20,4305,fp16,Intel Xeon @ 2.20GHz (Kaggle),81.93,14.2,0.027
+CNN,5000,20,4305,dynrange,Intel Xeon @ 2.20GHz (Kaggle),81.93,11.8,0.0322
+CNN,5000,20,4305,int8,Intel Xeon @ 2.20GHz (Kaggle),81.28,11.9,0.0321
+CNN,10000,32,10341,f32,Intel Xeon @ 2.20GHz (Kaggle),87.73,45.2,0.0422
+CNN,10000,32,10341,fp16,Intel Xeon @ 2.20GHz (Kaggle),87.73,26.0,0.0423
+CNN,10000,32,10341,dynrange,Intel Xeon @ 2.20GHz (Kaggle),87.7,19.4,0.0517
+CNN,10000,32,10341,int8,Intel Xeon @ 2.20GHz (Kaggle),87.19,19.1,0.0513
+CNN,20000,44,18969,f32,Intel Xeon @ 2.20GHz (Kaggle),89.97,78.9,0.1418
+CNN,20000,44,18969,fp16,Intel Xeon @ 2.20GHz (Kaggle),89.98,42.8,0.08
+CNN,20000,44,18969,dynrange,Intel Xeon @ 2.20GHz (Kaggle),89.97,29.4,0.0947
+CNN,20000,44,18969,int8,Intel Xeon @ 2.20GHz (Kaggle),89.62,28.7,0.0932
+CNN,40000,64,39109,f32,Intel Xeon @ 2.20GHz (Kaggle),92.91,157.6,0.1436
+CNN,40000,64,39109,fp16,Intel Xeon @ 2.20GHz (Kaggle),92.91,82.1,0.144
+CNN,40000,64,39109,dynrange,Intel Xeon @ 2.20GHz (Kaggle),93.0,48.7,0.1804
+CNN,40000,64,39109,int8,Intel Xeon @ 2.20GHz (Kaggle),92.64,50.5,0.1543
+CNN,80000,92,79401,f32,Intel Xeon @ 2.20GHz (Kaggle),94.38,315.0,0.3
+CNN,80000,92,79401,fp16,Intel Xeon @ 2.20GHz (Kaggle),94.37,160.8,0.3008
+CNN,80000,92,79401,dynrange,Intel Xeon @ 2.20GHz (Kaggle),94.34,90.5,0.3541
+CNN,80000,92,79401,int8,Intel Xeon @ 2.20GHz (Kaggle),94.18,92.8,0.3239
+CNN,160000,132,161441,f32,Intel Xeon @ 2.20GHz (Kaggle),94.8,635.5,0.6307
+CNN,160000,132,161441,fp16,Intel Xeon @ 2.20GHz (Kaggle),94.8,321.1,0.6335
+CNN,160000,132,161441,dynrange,Intel Xeon @ 2.20GHz (Kaggle),94.82,170.4,0.6602
+CNN,160000,132,161441,int8,Intel Xeon @ 2.20GHz (Kaggle),94.78,177.2,0.6108
+LSTM,2500,12,2921,f32,Intel Xeon @ 2.20GHz (Kaggle),81.56,38.2,2.2136
+LSTM,2500,12,2921,fp16,Intel Xeon @ 2.20GHz (Kaggle),81.58,30.1,2.23
+LSTM,2500,12,2921,dynrange,Intel Xeon @ 2.20GHz (Kaggle),81.56,38.2,2.2093
+LSTM,5000,16,4661,f32,Intel Xeon @ 2.20GHz (Kaggle),82.88,47.7,2.2327
+LSTM,5000,16,4661,fp16,Intel Xeon @ 2.20GHz (Kaggle),82.87,34.8,2.2442
+LSTM,5000,16,4661,dynrange,Intel Xeon @ 2.20GHz (Kaggle),82.88,37.9,2.3359
+LSTM,10000,24,9293,f32,Intel Xeon @ 2.20GHz (Kaggle),88.82,71.3,2.4968
+LSTM,10000,24,9293,fp16,Intel Xeon @ 2.20GHz (Kaggle),88.83,46.6,2.4985
+LSTM,10000,24,9293,dynrange,Intel Xeon @ 2.20GHz (Kaggle),88.84,49.8,2.559
+LSTM,20000,36,19121,f32,Intel Xeon @ 2.20GHz (Kaggle),91.15,117.8,2.8411
+LSTM,20000,36,19121,fp16,Intel Xeon @ 2.20GHz (Kaggle),91.14,69.9,2.8782
+LSTM,20000,36,19121,dynrange,Intel Xeon @ 2.20GHz (Kaggle),91.19,70.3,2.9129
+LSTM,40000,52,37601,f32,Intel Xeon @ 2.20GHz (Kaggle),92.46,200.9,3.3167
+LSTM,40000,52,37601,fp16,Intel Xeon @ 2.20GHz (Kaggle),92.45,111.4,3.3199
+LSTM,40000,52,37601,dynrange,Intel Xeon @ 2.20GHz (Kaggle),92.43,102.9,3.3323
+LSTM,80000,76,76841,f32,Intel Xeon @ 2.20GHz (Kaggle),93.07,370.5,4.3433
+LSTM,80000,76,76841,fp16,Intel Xeon @ 2.20GHz (Kaggle),93.07,196.2,4.3495
+LSTM,80000,76,76841,dynrange,Intel Xeon @ 2.20GHz (Kaggle),93.13,163.1,4.1626
+LSTM,160000,112,161621,f32,Intel Xeon @ 2.20GHz (Kaggle),94.3,726.1,6.2725
+LSTM,160000,112,161621,fp16,Intel Xeon @ 2.20GHz (Kaggle),94.3,374.0,6.3959
+LSTM,160000,112,161621,dynrange,Intel Xeon @ 2.20GHz (Kaggle),94.33,278.7,5.417
+MHA,2500,20,1993,f32,Intel Xeon @ 2.20GHz (Kaggle),85.49,24.6,0.4454
+MHA,2500,20,1993,fp16,Intel Xeon @ 2.20GHz (Kaggle),85.5,23.6,0.4473
+MHA,2500,20,1993,dynrange,Intel Xeon @ 2.20GHz (Kaggle),85.49,24.6,0.4464
+MHA,2500,20,1993,int8,Intel Xeon @ 2.20GHz (Kaggle),77.75,24.5,3.9486
+MHA,5000,32,5253,f32,Intel Xeon @ 2.20GHz (Kaggle),89.95,37.3,0.4643
+MHA,5000,32,5253,fp16,Intel Xeon @ 2.20GHz (Kaggle),89.94,29.9,0.4637
+MHA,5000,32,5253,dynrange,Intel Xeon @ 2.20GHz (Kaggle),89.95,37.3,0.475
+MHA,5000,32,5253,int8,Intel Xeon @ 2.20GHz (Kaggle),82.2,29.2,4.4691
+MHA,10000,48,10949,f32,Intel Xeon @ 2.20GHz (Kaggle),91.83,59.6,0.5214
+MHA,10000,48,10949,fp16,Intel Xeon @ 2.20GHz (Kaggle),91.82,41.1,0.5218
+MHA,10000,48,10949,dynrange,Intel Xeon @ 2.20GHz (Kaggle),91.87,35.4,0.6135
+MHA,10000,48,10949,int8,Intel Xeon @ 2.20GHz (Kaggle),85.99,36.6,5.3278
+MHA,20000,68,19849,f32,Intel Xeon @ 2.20GHz (Kaggle),92.34,94.3,0.5772
+MHA,20000,68,19849,fp16,Intel Xeon @ 2.20GHz (Kaggle),92.34,58.4,0.5726
+MHA,20000,68,19849,dynrange,Intel Xeon @ 2.20GHz (Kaggle),92.3,43.8,0.7123
+MHA,20000,68,19849,int8,Intel Xeon @ 2.20GHz (Kaggle),88.26,47.4,5.4374
+MHA,40000,96,40325,f32,Intel Xeon @ 2.20GHz (Kaggle),92.61,174.3,0.6987
+MHA,40000,96,40325,fp16,Intel Xeon @ 2.20GHz (Kaggle),92.62,98.4,0.7004
+MHA,40000,96,40325,dynrange,Intel Xeon @ 2.20GHz (Kaggle),92.58,67.2,0.8741
+MHA,40000,96,40325,int8,Intel Xeon @ 2.20GHz (Kaggle),90.49,70.8,6.7467
+MHA,80000,136,78885,f32,Intel Xeon @ 2.20GHz (Kaggle),92.53,325.0,1.1419
+MHA,80000,136,78885,fp16,Intel Xeon @ 2.20GHz (Kaggle),92.54,173.7,1.1417
+MHA,80000,136,78885,dynrange,Intel Xeon @ 2.20GHz (Kaggle),92.52,109.4,1.292
+MHA,80000,136,78885,int8,Intel Xeon @ 2.20GHz (Kaggle),90.5,113.0,7.7941
+MHA,160000,196,157577,f32,Intel Xeon @ 2.20GHz (Kaggle),92.78,632.3,1.528
+MHA,160000,196,157577,fp16,Intel Xeon @ 2.20GHz (Kaggle),92.79,327.4,1.5371
+MHA,160000,196,157577,dynrange,Intel Xeon @ 2.20GHz (Kaggle),92.77,192.9,1.8464
+MHA,160000,196,157577,int8,Intel Xeon @ 2.20GHz (Kaggle),85.26,196.5,9.4306
+MLP-Mixer,2500,12,2263,f32,Intel Xeon @ 2.20GHz (Kaggle),67.71,19.4,0.012
+MLP-Mixer,2500,12,2263,fp16,Intel Xeon @ 2.20GHz (Kaggle),67.7,16.7,0.0121
+MLP-Mixer,2500,12,2263,dynrange,Intel Xeon @ 2.20GHz (Kaggle),67.71,19.4,0.0121
+MLP-Mixer,2500,12,2263,int8,Intel Xeon @ 2.20GHz (Kaggle),54.91,17.9,0.0385
+MLP-Mixer,5000,28,5159,f32,Intel Xeon @ 2.20GHz (Kaggle),78.57,30.7,0.0169
+MLP-Mixer,5000,28,5159,fp16,Intel Xeon @ 2.20GHz (Kaggle),78.58,22.4,0.017
+MLP-Mixer,5000,28,5159,dynrange,Intel Xeon @ 2.20GHz (Kaggle),78.51,23.9,0.0209
+MLP-Mixer,5000,28,5159,int8,Intel Xeon @ 2.20GHz (Kaggle),73.83,21.5,0.0689
+MLP-Mixer,10000,56,10227,f32,Intel Xeon @ 2.20GHz (Kaggle),83.96,50.5,0.0287
+MLP-Mixer,10000,56,10227,fp16,Intel Xeon @ 2.20GHz (Kaggle),83.96,32.3,0.0288
+MLP-Mixer,10000,56,10227,dynrange,Intel Xeon @ 2.20GHz (Kaggle),84.06,24.8,0.0506
+MLP-Mixer,10000,56,10227,int8,Intel Xeon @ 2.20GHz (Kaggle),80.27,28.0,0.1243
+MLP-Mixer,20000,108,19639,f32,Intel Xeon @ 2.20GHz (Kaggle),87.53,87.3,0.0652
+MLP-Mixer,20000,108,19639,fp16,Intel Xeon @ 2.20GHz (Kaggle),87.54,50.7,0.0647
+MLP-Mixer,20000,108,19639,dynrange,Intel Xeon @ 2.20GHz (Kaggle),87.46,36.9,0.1148
+MLP-Mixer,20000,108,19639,int8,Intel Xeon @ 2.20GHz (Kaggle),82.61,39.9,0.2412
+MLP-Mixer,40000,220,39911,f32,Intel Xeon @ 2.20GHz (Kaggle),90.37,166.5,0.1798
+MLP-Mixer,40000,220,39911,fp16,Intel Xeon @ 2.20GHz (Kaggle),90.37,90.2,0.1813
+MLP-Mixer,40000,220,39911,dynrange,Intel Xeon @ 2.20GHz (Kaggle),90.36,59.8,0.3103
+MLP-Mixer,40000,220,39911,int8,Intel Xeon @ 2.20GHz (Kaggle),82.64,65.6,0.5528
+MLP-Mixer,80000,440,79731,f32,Intel Xeon @ 2.20GHz (Kaggle),92.18,322.0,0.6082
+MLP-Mixer,80000,440,79731,fp16,Intel Xeon @ 2.20GHz (Kaggle),92.17,168.0,0.6103
+MLP-Mixer,80000,440,79731,dynrange,Intel Xeon @ 2.20GHz (Kaggle),92.15,107.7,0.9752
+MLP-Mixer,80000,440,79731,int8,Intel Xeon @ 2.20GHz (Kaggle),85.06,116.1,1.4124
+MLP-Mixer,160000,884,160095,f32,Intel Xeon @ 2.20GHz (Kaggle),93.4,636.0,2.2603
+MLP-Mixer,160000,884,160095,fp16,Intel Xeon @ 2.20GHz (Kaggle),93.4,325.0,2.2499
+MLP-Mixer,160000,884,160095,dynrange,Intel Xeon @ 2.20GHz (Kaggle),93.37,204.4,3.5635
+MLP-Mixer,160000,884,160095,int8,Intel Xeon @ 2.20GHz (Kaggle),91.58,218.0,4.1959
