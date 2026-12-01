@@ -1,0 +1,5 @@
+platform,cpu,model,mode,share,val_accuracy,test_accuracy,ms,kB
+Xeon,Intel(R) Xeon(R) CPU @ 2.20GHz,CNN-m,fp16,1.0,0.9324,0.9291,0.144,82.14453125
+EPYC,AMD EPYC 7763 64-Core Processor,CNN-m,dynrange,0.8962,0.932,0.93,0.1099,48.6875
+i5,11th Gen Intel(R) Core(TM) i5-1135G7 @ 2.40GHz,CNN-l,dynrange,1.0,0.9469,0.9434,0.0793,90.5
+N2,Neoverse-N2,CNN-l,dynrange,1.0,0.9469,0.9434,0.1027,90.5

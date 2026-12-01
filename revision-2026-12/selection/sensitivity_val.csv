@@ -1,0 +1,5 @@
+процесор,переможець (рівномірно),"область ×1,5","область ×0,5",нормальний навколо середніх,середні ваги (точка),ваги кожного експерта,без одного експерта
+Xeon,CNN-m fp16 100.0 %,CNN-m fp16 94.7 %,CNN-m fp16 100.0 %,CNN-m fp16 97.4 %,CNN-m fp16,6 із 6,"6 із 6, частка 100.0–100.0 %"
+EPYC,CNN-m dynrange 89.6 %,CNN-m dynrange 73.6 %,CNN-m dynrange 100.0 %,CNN-m dynrange 69.2 %,CNN-m dynrange,5 із 6,"6 із 6, частка 78.0–97.3 %"
+i5,CNN-l dynrange 100.0 %,CNN-l dynrange 100.0 %,CNN-l dynrange 100.0 %,CNN-l dynrange 99.5 %,CNN-l dynrange,6 із 6,"6 із 6, частка 100.0–100.0 %"
+N2,CNN-l dynrange 100.0 %,CNN-l dynrange 100.0 %,CNN-l dynrange 100.0 %,CNN-l dynrange 99.5 %,CNN-l dynrange,6 із 6,"6 із 6, частка 100.0–100.0 %"

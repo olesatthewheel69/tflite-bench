@@ -1,0 +1,21 @@
+repeat,platform,winner,share
+0,Xeon,CNN-m fp16,0.9301
+0,EPYC,CNN-m dynrange,1.0
+0,i5,CNN-l dynrange,0.7582
+0,N2,CNN-l dynrange,0.8339
+1,Xeon,CNN-m fp16,0.4598
+1,EPYC,CNN-l dynrange,0.8187
+1,i5,CNN-l dynrange,1.0
+1,N2,CNN-l dynrange,1.0
+2,Xeon,CNN-m fp16,0.9564
+2,EPYC,CNN-m dynrange,0.9958
+2,i5,CNN-l dynrange,0.8931
+2,N2,CNN-l dynrange,0.9505
+3,Xeon,CNN-m fp16,0.9847
+3,EPYC,CNN-m dynrange,1.0
+3,i5,CNN-l dynrange,0.8542
+3,N2,CNN-l dynrange,0.8952
+4,Xeon,CNN-m fp16,0.986
+4,EPYC,CNN-m dynrange,1.0
+4,i5,CNN-m dynrange,0.7656
+4,N2,CNN-m dynrange,0.619
